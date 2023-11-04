@@ -23,21 +23,24 @@ namespace _06_Ending
     {
         static void Main(string[] args)
         {
-            //string input = Console.ReadLine(); //dream stream //cornflakes kellogs
+            string input = Console.ReadLine(); //dream stream //cornflakes kellogs
 
 
 
-            //string[] word = new string[input.Split().Length];
+            string[] word = new string[input.Split().Length];
 
-            //for (int i = 0; i < input.Split().Length; i++)
-            //{
-            //    word[i]= input.Split(" ")[i];
-            //    word[i] = reverse(word[i]);
-            //}
-            //string final = match(word[0], word[1]);
-            //Console.WriteLine(reverse(final));
+            for (int i = 0; i < input.Split().Length; i++)
+            {
+                word[i] = input.Split(" ")[i];
+                word[i] = reverse(word[i]);
+            }
+            string final = match(word[0], word[1]);
+            Console.WriteLine(reverse(final));
 
 
+
+            // Asif's solution
+            /*
             string input = "dream stream";
             string reversed = string.Empty;
             for (int i = input.Length-1; i >= 0; i--)
@@ -59,6 +62,7 @@ namespace _06_Ending
                 else break;
             }
             Console.WriteLine(output);
+            */
         }
 
         static string reverse(string w)
