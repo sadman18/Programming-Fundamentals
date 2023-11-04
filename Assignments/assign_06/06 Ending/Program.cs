@@ -39,7 +39,7 @@ namespace _06_Ending
 
 
 
-            // Asif's solution
+            // Asif's solution is better
             /*
             string input = "dream stream";
             string reversed = string.Empty;
