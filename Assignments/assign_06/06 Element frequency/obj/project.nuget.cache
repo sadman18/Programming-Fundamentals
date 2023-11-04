@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "2hHYSRQWxKyDh2dPzQlzA3CYh1j6PBr6ZCZ2X00HelUEooFZX68G3u01zrWIcvynqWx7ZzgPK6p7oaULC3Jx8Q==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_06\\06 Element frequency\\06 Element frequency.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

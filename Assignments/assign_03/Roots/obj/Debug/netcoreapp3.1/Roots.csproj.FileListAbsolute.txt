@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Roots\bin\Debug\netcoreapp3.1\Roots.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Roots\bin\Debug\netcoreapp3.1\Roots.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Roots\bin\Debug\netcoreapp3.1\Roots.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Roots\bin\Debug\netcoreapp3.1\Roots.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Roots\bin\Debug\netcoreapp3.1\Roots.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Roots\bin\Debug\netcoreapp3.1\Roots.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Roots\obj\Debug\netcoreapp3.1\Roots.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Roots\obj\Debug\netcoreapp3.1\Roots.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Roots\obj\Debug\netcoreapp3.1\Roots.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Roots\obj\Debug\netcoreapp3.1\Roots.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Roots\obj\Debug\netcoreapp3.1\Roots.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Roots\obj\Debug\netcoreapp3.1\Roots.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Roots\obj\Debug\netcoreapp3.1\Roots.genruntimeconfig.cache

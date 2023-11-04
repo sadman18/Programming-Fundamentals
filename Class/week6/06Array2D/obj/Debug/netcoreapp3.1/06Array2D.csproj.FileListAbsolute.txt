@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06Array2D\bin\Debug\netcoreapp3.1\06Array2D.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06Array2D\bin\Debug\netcoreapp3.1\06Array2D.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06Array2D\bin\Debug\netcoreapp3.1\06Array2D.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06Array2D\bin\Debug\netcoreapp3.1\06Array2D.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06Array2D\bin\Debug\netcoreapp3.1\06Array2D.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06Array2D\bin\Debug\netcoreapp3.1\06Array2D.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06Array2D\obj\Debug\netcoreapp3.1\06Array2D.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06Array2D\obj\Debug\netcoreapp3.1\06Array2D.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06Array2D\obj\Debug\netcoreapp3.1\06Array2D.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06Array2D\obj\Debug\netcoreapp3.1\06Array2D.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06Array2D\obj\Debug\netcoreapp3.1\06Array2D.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06Array2D\obj\Debug\netcoreapp3.1\06Array2D.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06Array2D\obj\Debug\netcoreapp3.1\06Array2D.genruntimeconfig.cache

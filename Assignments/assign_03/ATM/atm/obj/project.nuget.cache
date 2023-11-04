@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "pAhnfnMNFEO6WnQx/DtrwsDke276KM/HjUHIqff4pgatn77osu0CfNKbsh//7JxDX94vz3qYiVl27NgSVtngrw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_03\\ATM\\atm\\atm.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

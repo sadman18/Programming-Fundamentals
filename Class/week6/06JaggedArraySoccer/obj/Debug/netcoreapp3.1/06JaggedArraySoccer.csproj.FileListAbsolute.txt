@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArraySoccer\bin\Debug\netcoreapp3.1\06JaggedArraySoccer.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArraySoccer\bin\Debug\netcoreapp3.1\06JaggedArraySoccer.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArraySoccer\bin\Debug\netcoreapp3.1\06JaggedArraySoccer.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArraySoccer\bin\Debug\netcoreapp3.1\06JaggedArraySoccer.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArraySoccer\bin\Debug\netcoreapp3.1\06JaggedArraySoccer.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArraySoccer\bin\Debug\netcoreapp3.1\06JaggedArraySoccer.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArraySoccer\obj\Debug\netcoreapp3.1\06JaggedArraySoccer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArraySoccer\obj\Debug\netcoreapp3.1\06JaggedArraySoccer.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArraySoccer\obj\Debug\netcoreapp3.1\06JaggedArraySoccer.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArraySoccer\obj\Debug\netcoreapp3.1\06JaggedArraySoccer.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArraySoccer\obj\Debug\netcoreapp3.1\06JaggedArraySoccer.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArraySoccer\obj\Debug\netcoreapp3.1\06JaggedArraySoccer.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArraySoccer\obj\Debug\netcoreapp3.1\06JaggedArraySoccer.genruntimeconfig.cache

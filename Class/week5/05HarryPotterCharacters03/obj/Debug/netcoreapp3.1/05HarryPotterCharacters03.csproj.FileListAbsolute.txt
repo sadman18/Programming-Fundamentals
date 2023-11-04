@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotterCharacters03\bin\Debug\netcoreapp3.1\05HarryPotterCharacters03.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotterCharacters03\bin\Debug\netcoreapp3.1\05HarryPotterCharacters03.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotterCharacters03\bin\Debug\netcoreapp3.1\05HarryPotterCharacters03.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotterCharacters03\bin\Debug\netcoreapp3.1\05HarryPotterCharacters03.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotterCharacters03\bin\Debug\netcoreapp3.1\05HarryPotterCharacters03.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotterCharacters03\bin\Debug\netcoreapp3.1\05HarryPotterCharacters03.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotterCharacters03\obj\Debug\netcoreapp3.1\05HarryPotterCharacters03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotterCharacters03\obj\Debug\netcoreapp3.1\05HarryPotterCharacters03.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotterCharacters03\obj\Debug\netcoreapp3.1\05HarryPotterCharacters03.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotterCharacters03\obj\Debug\netcoreapp3.1\05HarryPotterCharacters03.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotterCharacters03\obj\Debug\netcoreapp3.1\05HarryPotterCharacters03.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotterCharacters03\obj\Debug\netcoreapp3.1\05HarryPotterCharacters03.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotterCharacters03\obj\Debug\netcoreapp3.1\05HarryPotterCharacters03.genruntimeconfig.cache

@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArray\bin\Debug\netcoreapp3.1\06JaggedArray.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArray\bin\Debug\netcoreapp3.1\06JaggedArray.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArray\bin\Debug\netcoreapp3.1\06JaggedArray.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArray\bin\Debug\netcoreapp3.1\06JaggedArray.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArray\bin\Debug\netcoreapp3.1\06JaggedArray.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArray\bin\Debug\netcoreapp3.1\06JaggedArray.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArray\obj\Debug\netcoreapp3.1\06JaggedArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArray\obj\Debug\netcoreapp3.1\06JaggedArray.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArray\obj\Debug\netcoreapp3.1\06JaggedArray.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArray\obj\Debug\netcoreapp3.1\06JaggedArray.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArray\obj\Debug\netcoreapp3.1\06JaggedArray.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArray\obj\Debug\netcoreapp3.1\06JaggedArray.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06JaggedArray\obj\Debug\netcoreapp3.1\06JaggedArray.genruntimeconfig.cache

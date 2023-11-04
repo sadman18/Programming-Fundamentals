@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 SplitEmUp\bin\Debug\netcoreapp3.1\05 SplitEmUp.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 SplitEmUp\bin\Debug\netcoreapp3.1\05 SplitEmUp.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 SplitEmUp\bin\Debug\netcoreapp3.1\05 SplitEmUp.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 SplitEmUp\bin\Debug\netcoreapp3.1\05 SplitEmUp.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 SplitEmUp\bin\Debug\netcoreapp3.1\05 SplitEmUp.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 SplitEmUp\bin\Debug\netcoreapp3.1\05 SplitEmUp.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 SplitEmUp\obj\Debug\netcoreapp3.1\05 SplitEmUp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 SplitEmUp\obj\Debug\netcoreapp3.1\05 SplitEmUp.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 SplitEmUp\obj\Debug\netcoreapp3.1\05 SplitEmUp.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 SplitEmUp\obj\Debug\netcoreapp3.1\05 SplitEmUp.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 SplitEmUp\obj\Debug\netcoreapp3.1\05 SplitEmUp.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 SplitEmUp\obj\Debug\netcoreapp3.1\05 SplitEmUp.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 SplitEmUp\obj\Debug\netcoreapp3.1\05 SplitEmUp.genruntimeconfig.cache

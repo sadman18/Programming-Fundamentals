@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 IsoGram\bin\Debug\netcoreapp3.1\05 IsoGram.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 IsoGram\bin\Debug\netcoreapp3.1\05 IsoGram.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 IsoGram\bin\Debug\netcoreapp3.1\05 IsoGram.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 IsoGram\bin\Debug\netcoreapp3.1\05 IsoGram.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 IsoGram\bin\Debug\netcoreapp3.1\05 IsoGram.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 IsoGram\bin\Debug\netcoreapp3.1\05 IsoGram.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 IsoGram\obj\Debug\netcoreapp3.1\05 IsoGram.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 IsoGram\obj\Debug\netcoreapp3.1\05 IsoGram.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 IsoGram\obj\Debug\netcoreapp3.1\05 IsoGram.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 IsoGram\obj\Debug\netcoreapp3.1\05 IsoGram.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 IsoGram\obj\Debug\netcoreapp3.1\05 IsoGram.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 IsoGram\obj\Debug\netcoreapp3.1\05 IsoGram.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 IsoGram\obj\Debug\netcoreapp3.1\05 IsoGram.genruntimeconfig.cache

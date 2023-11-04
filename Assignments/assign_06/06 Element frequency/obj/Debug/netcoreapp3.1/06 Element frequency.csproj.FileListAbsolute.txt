@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Element frequency\bin\Debug\netcoreapp3.1\06 Element frequency.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Element frequency\bin\Debug\netcoreapp3.1\06 Element frequency.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Element frequency\bin\Debug\netcoreapp3.1\06 Element frequency.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Element frequency\bin\Debug\netcoreapp3.1\06 Element frequency.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Element frequency\bin\Debug\netcoreapp3.1\06 Element frequency.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Element frequency\bin\Debug\netcoreapp3.1\06 Element frequency.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Element frequency\obj\Debug\netcoreapp3.1\06 Element frequency.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Element frequency\obj\Debug\netcoreapp3.1\06 Element frequency.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Element frequency\obj\Debug\netcoreapp3.1\06 Element frequency.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Element frequency\obj\Debug\netcoreapp3.1\06 Element frequency.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Element frequency\obj\Debug\netcoreapp3.1\06 Element frequency.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Element frequency\obj\Debug\netcoreapp3.1\06 Element frequency.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Element frequency\obj\Debug\netcoreapp3.1\06 Element frequency.genruntimeconfig.cache

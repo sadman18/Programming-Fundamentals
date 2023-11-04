@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Uc/ddCMzk7evTljcDnlpXu+vZFhldqquyaDqqKfAaMHXg6+hF9orrzkYuQgXd7YJXtDsu9wLBYwfAekrjMYwEw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Class\\week6\\06JaggedArray\\06JaggedArray.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

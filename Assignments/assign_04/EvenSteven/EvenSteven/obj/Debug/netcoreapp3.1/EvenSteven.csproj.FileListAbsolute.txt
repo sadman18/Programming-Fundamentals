@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\EvenSteven\EvenSteven\bin\Debug\netcoreapp3.1\EvenSteven.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\EvenSteven\EvenSteven\bin\Debug\netcoreapp3.1\EvenSteven.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\EvenSteven\EvenSteven\bin\Debug\netcoreapp3.1\EvenSteven.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\EvenSteven\EvenSteven\bin\Debug\netcoreapp3.1\EvenSteven.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\EvenSteven\EvenSteven\bin\Debug\netcoreapp3.1\EvenSteven.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\EvenSteven\EvenSteven\bin\Debug\netcoreapp3.1\EvenSteven.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\EvenSteven\EvenSteven\obj\Debug\netcoreapp3.1\EvenSteven.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\EvenSteven\EvenSteven\obj\Debug\netcoreapp3.1\EvenSteven.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\EvenSteven\EvenSteven\obj\Debug\netcoreapp3.1\EvenSteven.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\EvenSteven\EvenSteven\obj\Debug\netcoreapp3.1\EvenSteven.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\EvenSteven\EvenSteven\obj\Debug\netcoreapp3.1\EvenSteven.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\EvenSteven\EvenSteven\obj\Debug\netcoreapp3.1\EvenSteven.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\EvenSteven\EvenSteven\obj\Debug\netcoreapp3.1\EvenSteven.genruntimeconfig.cache

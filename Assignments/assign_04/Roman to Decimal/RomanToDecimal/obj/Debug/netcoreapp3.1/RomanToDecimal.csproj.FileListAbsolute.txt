@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Roman to Decimal\RomanToDecimal\bin\Debug\netcoreapp3.1\RomanToDecimal.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Roman to Decimal\RomanToDecimal\bin\Debug\netcoreapp3.1\RomanToDecimal.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Roman to Decimal\RomanToDecimal\bin\Debug\netcoreapp3.1\RomanToDecimal.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Roman to Decimal\RomanToDecimal\bin\Debug\netcoreapp3.1\RomanToDecimal.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Roman to Decimal\RomanToDecimal\bin\Debug\netcoreapp3.1\RomanToDecimal.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Roman to Decimal\RomanToDecimal\bin\Debug\netcoreapp3.1\RomanToDecimal.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Roman to Decimal\RomanToDecimal\obj\Debug\netcoreapp3.1\RomanToDecimal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Roman to Decimal\RomanToDecimal\obj\Debug\netcoreapp3.1\RomanToDecimal.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Roman to Decimal\RomanToDecimal\obj\Debug\netcoreapp3.1\RomanToDecimal.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Roman to Decimal\RomanToDecimal\obj\Debug\netcoreapp3.1\RomanToDecimal.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Roman to Decimal\RomanToDecimal\obj\Debug\netcoreapp3.1\RomanToDecimal.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Roman to Decimal\RomanToDecimal\obj\Debug\netcoreapp3.1\RomanToDecimal.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Roman to Decimal\RomanToDecimal\obj\Debug\netcoreapp3.1\RomanToDecimal.genruntimeconfig.cache

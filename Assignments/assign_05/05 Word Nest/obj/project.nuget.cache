@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "EmEh3C6M69hqFotoTZrjhOU5GD+paIoZ17sVU134Qi5WldJ0bxRzyf2y45GqbT2OOFxxu0Jf2rUFx2vne5d8Vg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_05\\05 Word Nest\\05 Word Nest.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

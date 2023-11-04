@@ -1,0 +1,14 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05RapunzelPractice\bin\Debug\netcoreapp3.1\Rapunzel.txt
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05RapunzelPractice\bin\Debug\netcoreapp3.1\05RapunzelPractice.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05RapunzelPractice\bin\Debug\netcoreapp3.1\05RapunzelPractice.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05RapunzelPractice\bin\Debug\netcoreapp3.1\05RapunzelPractice.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05RapunzelPractice\bin\Debug\netcoreapp3.1\05RapunzelPractice.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05RapunzelPractice\bin\Debug\netcoreapp3.1\05RapunzelPractice.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05RapunzelPractice\bin\Debug\netcoreapp3.1\05RapunzelPractice.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05RapunzelPractice\obj\Debug\netcoreapp3.1\05RapunzelPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05RapunzelPractice\obj\Debug\netcoreapp3.1\05RapunzelPractice.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05RapunzelPractice\obj\Debug\netcoreapp3.1\05RapunzelPractice.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05RapunzelPractice\obj\Debug\netcoreapp3.1\05RapunzelPractice.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05RapunzelPractice\obj\Debug\netcoreapp3.1\05RapunzelPractice.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05RapunzelPractice\obj\Debug\netcoreapp3.1\05RapunzelPractice.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05RapunzelPractice\obj\Debug\netcoreapp3.1\05RapunzelPractice.genruntimeconfig.cache

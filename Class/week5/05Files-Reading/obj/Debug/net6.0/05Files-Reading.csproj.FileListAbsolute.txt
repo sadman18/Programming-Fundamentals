@@ -1,0 +1,15 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\bin\Debug\net6.0\05Files-Reading.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\bin\Debug\net6.0\05Files-Reading.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\bin\Debug\net6.0\05Files-Reading.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\bin\Debug\net6.0\05Files-Reading.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\bin\Debug\net6.0\05Files-Reading.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\obj\Debug\net6.0\05Files-Reading.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\obj\Debug\net6.0\05Files-Reading.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\obj\Debug\net6.0\05Files-Reading.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\obj\Debug\net6.0\05Files-Reading.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\obj\Debug\net6.0\05Files-Reading.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\obj\Debug\net6.0\refint\05Files-Reading.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\obj\Debug\net6.0\05Files-Reading.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\obj\Debug\net6.0\05Files-Reading.genruntimeconfig.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\obj\Debug\net6.0\ref\05Files-Reading.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05Files-Reading\bin\Debug\net6.0\Rapunzel.txt

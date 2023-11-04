@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Floyd's triangle\04 Floyd's triangle\bin\Debug\netcoreapp3.1\04 Floyd's triangle.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Floyd's triangle\04 Floyd's triangle\bin\Debug\netcoreapp3.1\04 Floyd's triangle.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Floyd's triangle\04 Floyd's triangle\bin\Debug\netcoreapp3.1\04 Floyd's triangle.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Floyd's triangle\04 Floyd's triangle\bin\Debug\netcoreapp3.1\04 Floyd's triangle.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Floyd's triangle\04 Floyd's triangle\bin\Debug\netcoreapp3.1\04 Floyd's triangle.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Floyd's triangle\04 Floyd's triangle\bin\Debug\netcoreapp3.1\04 Floyd's triangle.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Floyd's triangle\04 Floyd's triangle\obj\Debug\netcoreapp3.1\04 Floyd's triangle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Floyd's triangle\04 Floyd's triangle\obj\Debug\netcoreapp3.1\04 Floyd's triangle.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Floyd's triangle\04 Floyd's triangle\obj\Debug\netcoreapp3.1\04 Floyd's triangle.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Floyd's triangle\04 Floyd's triangle\obj\Debug\netcoreapp3.1\04 Floyd's triangle.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Floyd's triangle\04 Floyd's triangle\obj\Debug\netcoreapp3.1\04 Floyd's triangle.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Floyd's triangle\04 Floyd's triangle\obj\Debug\netcoreapp3.1\04 Floyd's triangle.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Floyd's triangle\04 Floyd's triangle\obj\Debug\netcoreapp3.1\04 Floyd's triangle.genruntimeconfig.cache

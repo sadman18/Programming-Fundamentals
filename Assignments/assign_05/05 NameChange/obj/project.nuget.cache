@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "zF90E40zI0vGmDL/SvlAGOrsLoDJsmLcisqTDFqEHYAY+Wfc1IqOgMzmhz2JIaNjrwvFidytrqJWLTf+LAQ1sQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_05\\05 NameChange\\05 NameChange.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "cugMKvX0uBcG7roEeE4WmMGQvsXcGN73CM9AtGKL0SWVOc1Ybg5tV1OzOSOK7CdxjMLjLJ5NUs2mixNYdIW20g==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_04\\Factorial\\04Factorial\\04Factorial.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

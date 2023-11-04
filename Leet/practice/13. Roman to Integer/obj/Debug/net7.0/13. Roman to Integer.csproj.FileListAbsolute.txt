@@ -1,0 +1,14 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Leet\practice\13. Roman to Integer\bin\Debug\net7.0\13. Roman to Integer.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Leet\practice\13. Roman to Integer\bin\Debug\net7.0\13. Roman to Integer.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Leet\practice\13. Roman to Integer\bin\Debug\net7.0\13. Roman to Integer.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Leet\practice\13. Roman to Integer\bin\Debug\net7.0\13. Roman to Integer.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Leet\practice\13. Roman to Integer\bin\Debug\net7.0\13. Roman to Integer.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Leet\practice\13. Roman to Integer\obj\Debug\net7.0\13. Roman to Integer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Leet\practice\13. Roman to Integer\obj\Debug\net7.0\13. Roman to Integer.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Leet\practice\13. Roman to Integer\obj\Debug\net7.0\13. Roman to Integer.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Leet\practice\13. Roman to Integer\obj\Debug\net7.0\13. Roman to Integer.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Leet\practice\13. Roman to Integer\obj\Debug\net7.0\13. Roman to Integer.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Leet\practice\13. Roman to Integer\obj\Debug\net7.0\refint\13. Roman to Integer.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Leet\practice\13. Roman to Integer\obj\Debug\net7.0\13. Roman to Integer.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Leet\practice\13. Roman to Integer\obj\Debug\net7.0\13. Roman to Integer.genruntimeconfig.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Leet\practice\13. Roman to Integer\obj\Debug\net7.0\ref\13. Roman to Integer.dll

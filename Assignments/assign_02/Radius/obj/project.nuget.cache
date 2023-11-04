@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "N+G1fQLGDbK9JuEqK9kIZ7beB7cMGO7mfh/yS4oxG675xWxebo0ZuNE63kiLM9qyb7LGFzw76xj7mAkNGPVCEA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_02\\Radius\\Radius.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

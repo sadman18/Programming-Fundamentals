@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ge8FKuWO9yqpJ3zLFXmGUkjSQK3Xt6CzR3+EwmtXiWrZuUw/HdrBO76drgz4u4/F7hsdnosa8CdU0ZexeCKRbA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_04\\Hermonic Series\\04 Harmonic series\\04 Harmonic series.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 NameChange\bin\Debug\netcoreapp3.1\05 NameChange.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 NameChange\bin\Debug\netcoreapp3.1\05 NameChange.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 NameChange\bin\Debug\netcoreapp3.1\05 NameChange.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 NameChange\bin\Debug\netcoreapp3.1\05 NameChange.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 NameChange\bin\Debug\netcoreapp3.1\05 NameChange.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 NameChange\bin\Debug\netcoreapp3.1\05 NameChange.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 NameChange\obj\Debug\netcoreapp3.1\05 NameChange.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 NameChange\obj\Debug\netcoreapp3.1\05 NameChange.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 NameChange\obj\Debug\netcoreapp3.1\05 NameChange.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 NameChange\obj\Debug\netcoreapp3.1\05 NameChange.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 NameChange\obj\Debug\netcoreapp3.1\05 NameChange.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 NameChange\obj\Debug\netcoreapp3.1\05 NameChange.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\05 NameChange\obj\Debug\netcoreapp3.1\05 NameChange.genruntimeconfig.cache

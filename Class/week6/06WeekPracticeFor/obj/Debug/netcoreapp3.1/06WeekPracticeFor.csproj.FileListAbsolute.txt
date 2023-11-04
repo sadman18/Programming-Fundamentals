@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06WeekPracticeFor\bin\Debug\netcoreapp3.1\06WeekPracticeFor.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06WeekPracticeFor\bin\Debug\netcoreapp3.1\06WeekPracticeFor.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06WeekPracticeFor\bin\Debug\netcoreapp3.1\06WeekPracticeFor.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06WeekPracticeFor\bin\Debug\netcoreapp3.1\06WeekPracticeFor.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06WeekPracticeFor\bin\Debug\netcoreapp3.1\06WeekPracticeFor.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06WeekPracticeFor\bin\Debug\netcoreapp3.1\06WeekPracticeFor.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06WeekPracticeFor\obj\Debug\netcoreapp3.1\06WeekPracticeFor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06WeekPracticeFor\obj\Debug\netcoreapp3.1\06WeekPracticeFor.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06WeekPracticeFor\obj\Debug\netcoreapp3.1\06WeekPracticeFor.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06WeekPracticeFor\obj\Debug\netcoreapp3.1\06WeekPracticeFor.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06WeekPracticeFor\obj\Debug\netcoreapp3.1\06WeekPracticeFor.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06WeekPracticeFor\obj\Debug\netcoreapp3.1\06WeekPracticeFor.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week6\06WeekPracticeFor\obj\Debug\netcoreapp3.1\06WeekPracticeFor.genruntimeconfig.cache

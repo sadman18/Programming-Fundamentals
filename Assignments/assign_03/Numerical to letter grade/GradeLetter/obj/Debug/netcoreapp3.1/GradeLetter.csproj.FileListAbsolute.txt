@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Numerical to letter grade\GradeLetter\bin\Debug\netcoreapp3.1\GradeLetter.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Numerical to letter grade\GradeLetter\bin\Debug\netcoreapp3.1\GradeLetter.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Numerical to letter grade\GradeLetter\bin\Debug\netcoreapp3.1\GradeLetter.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Numerical to letter grade\GradeLetter\bin\Debug\netcoreapp3.1\GradeLetter.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Numerical to letter grade\GradeLetter\bin\Debug\netcoreapp3.1\GradeLetter.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Numerical to letter grade\GradeLetter\bin\Debug\netcoreapp3.1\GradeLetter.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Numerical to letter grade\GradeLetter\obj\Debug\netcoreapp3.1\GradeLetter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Numerical to letter grade\GradeLetter\obj\Debug\netcoreapp3.1\GradeLetter.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Numerical to letter grade\GradeLetter\obj\Debug\netcoreapp3.1\GradeLetter.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Numerical to letter grade\GradeLetter\obj\Debug\netcoreapp3.1\GradeLetter.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Numerical to letter grade\GradeLetter\obj\Debug\netcoreapp3.1\GradeLetter.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Numerical to letter grade\GradeLetter\obj\Debug\netcoreapp3.1\GradeLetter.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Numerical to letter grade\GradeLetter\obj\Debug\netcoreapp3.1\GradeLetter.genruntimeconfig.cache

@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Positive Negative\bin\Debug\netcoreapp3.1\06 Positive Negative.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Positive Negative\bin\Debug\netcoreapp3.1\06 Positive Negative.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Positive Negative\bin\Debug\netcoreapp3.1\06 Positive Negative.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Positive Negative\bin\Debug\netcoreapp3.1\06 Positive Negative.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Positive Negative\bin\Debug\netcoreapp3.1\06 Positive Negative.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Positive Negative\bin\Debug\netcoreapp3.1\06 Positive Negative.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Positive Negative\obj\Debug\netcoreapp3.1\06 Positive Negative.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Positive Negative\obj\Debug\netcoreapp3.1\06 Positive Negative.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Positive Negative\obj\Debug\netcoreapp3.1\06 Positive Negative.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Positive Negative\obj\Debug\netcoreapp3.1\06 Positive Negative.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Positive Negative\obj\Debug\netcoreapp3.1\06 Positive Negative.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Positive Negative\obj\Debug\netcoreapp3.1\06 Positive Negative.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Positive Negative\obj\Debug\netcoreapp3.1\06 Positive Negative.genruntimeconfig.cache

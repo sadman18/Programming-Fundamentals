@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "6Zh5BgXldrco1eFTEphduF62OB9DKjD2c0uoU02B1L47t4CZ5WdT+zkkmNWONR3Ld156VrBHpjFNnZcUABJgUA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_05\\05 SplitEmUp\\05 SplitEmUp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

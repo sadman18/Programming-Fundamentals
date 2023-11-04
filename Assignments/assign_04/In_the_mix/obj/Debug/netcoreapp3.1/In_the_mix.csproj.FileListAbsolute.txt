@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\In_the_mix\bin\Debug\netcoreapp3.1\In_the_mix.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\In_the_mix\bin\Debug\netcoreapp3.1\In_the_mix.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\In_the_mix\bin\Debug\netcoreapp3.1\In_the_mix.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\In_the_mix\bin\Debug\netcoreapp3.1\In_the_mix.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\In_the_mix\bin\Debug\netcoreapp3.1\In_the_mix.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\In_the_mix\bin\Debug\netcoreapp3.1\In_the_mix.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\In_the_mix\obj\Debug\netcoreapp3.1\In_the_mix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\In_the_mix\obj\Debug\netcoreapp3.1\In_the_mix.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\In_the_mix\obj\Debug\netcoreapp3.1\In_the_mix.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\In_the_mix\obj\Debug\netcoreapp3.1\In_the_mix.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\In_the_mix\obj\Debug\netcoreapp3.1\In_the_mix.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\In_the_mix\obj\Debug\netcoreapp3.1\In_the_mix.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\In_the_mix\obj\Debug\netcoreapp3.1\In_the_mix.genruntimeconfig.cache

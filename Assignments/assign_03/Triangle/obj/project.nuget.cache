@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "cmMVnz/gw60qpHSmCXzEn1eDPH0dMN0vB4W/EZLRx5DP8BLI/y5tg7euLQN5YlLp0ICgKNPm1AeXjQf8llV6IA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_03\\Triangle\\Triangle.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

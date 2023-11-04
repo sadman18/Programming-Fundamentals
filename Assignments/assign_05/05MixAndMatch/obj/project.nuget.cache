@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "5TPFwC0S4KW7ixRd1oKffxpJlriDx3zIyhgHjj2vjuJ4II/9qlwpLo1EVKi01rP0J1+YM8/Mg34xBOkiI4UoXA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_05\\05MixAndMatch\\05MixAndMatch.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

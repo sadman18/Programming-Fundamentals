@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "F17t7kt0BeRc7zQDaFwihzvQvYTm89+8nAnecGMPQDDgzVjnsU+WGpV2+fUPEQRp856C2eZYjC6eS09CAKbGXg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_05\\05 Punctuation\\05 Punctuation.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

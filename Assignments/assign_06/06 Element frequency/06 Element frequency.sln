@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34202.233
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06 Element frequency", "06 Element frequency.csproj", "{4E7BCF31-2922-4CDB-B812-747F2ABE5E4F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E7BCF31-2922-4CDB-B812-747F2ABE5E4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E7BCF31-2922-4CDB-B812-747F2ABE5E4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E7BCF31-2922-4CDB-B812-747F2ABE5E4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E7BCF31-2922-4CDB-B812-747F2ABE5E4F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {83237711-23EF-4E5F-94D3-05CF36161F4F}
+	EndGlobalSection
+EndGlobal

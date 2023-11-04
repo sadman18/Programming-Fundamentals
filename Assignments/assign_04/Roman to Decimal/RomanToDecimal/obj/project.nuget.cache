@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "J7BIl8qzyBHOtIYX2c/7DZ3boEhLo7bniq4wPUaIBCrozf8IpHnmrxLhLx83zECQGQBywFBxFqJEteMt5VGFvQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_04\\Roman to Decimal\\RomanToDecimal\\RomanToDecimal.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

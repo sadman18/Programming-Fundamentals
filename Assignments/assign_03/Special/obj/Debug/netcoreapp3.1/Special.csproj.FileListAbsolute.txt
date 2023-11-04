@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Special\bin\Debug\netcoreapp3.1\Special.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Special\bin\Debug\netcoreapp3.1\Special.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Special\bin\Debug\netcoreapp3.1\Special.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Special\bin\Debug\netcoreapp3.1\Special.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Special\bin\Debug\netcoreapp3.1\Special.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Special\bin\Debug\netcoreapp3.1\Special.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Special\obj\Debug\netcoreapp3.1\Special.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Special\obj\Debug\netcoreapp3.1\Special.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Special\obj\Debug\netcoreapp3.1\Special.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Special\obj\Debug\netcoreapp3.1\Special.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Special\obj\Debug\netcoreapp3.1\Special.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Special\obj\Debug\netcoreapp3.1\Special.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Special\obj\Debug\netcoreapp3.1\Special.genruntimeconfig.cache

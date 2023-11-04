@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "XqppVYPQ0DHfBnV0e4dmejsVUDEDiLrdMkkzzNqxWwLHCgy4MbBLY0tkPmjRpR5AXIivGpZ8Vn4ww6e/k1P39A==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_02\\Circumference\\Circumference.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

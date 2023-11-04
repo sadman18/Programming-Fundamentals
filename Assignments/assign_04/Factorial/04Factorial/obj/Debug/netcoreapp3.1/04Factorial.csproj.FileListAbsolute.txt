@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Factorial\04Factorial\obj\Debug\netcoreapp3.1\04Factorial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Factorial\04Factorial\obj\Debug\netcoreapp3.1\04Factorial.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Factorial\04Factorial\obj\Debug\netcoreapp3.1\04Factorial.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Factorial\04Factorial\obj\Debug\netcoreapp3.1\04Factorial.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Factorial\04Factorial\bin\Debug\netcoreapp3.1\04Factorial.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Factorial\04Factorial\bin\Debug\netcoreapp3.1\04Factorial.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Factorial\04Factorial\bin\Debug\netcoreapp3.1\04Factorial.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Factorial\04Factorial\bin\Debug\netcoreapp3.1\04Factorial.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Factorial\04Factorial\bin\Debug\netcoreapp3.1\04Factorial.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Factorial\04Factorial\bin\Debug\netcoreapp3.1\04Factorial.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Factorial\04Factorial\obj\Debug\netcoreapp3.1\04Factorial.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Factorial\04Factorial\obj\Debug\netcoreapp3.1\04Factorial.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Factorial\04Factorial\obj\Debug\netcoreapp3.1\04Factorial.genruntimeconfig.cache

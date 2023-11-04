@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34202.233
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06JaggedArraySoccer", "06JaggedArraySoccer.csproj", "{39687500-B7D5-4845-A057-407B9BFC4871}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{39687500-B7D5-4845-A057-407B9BFC4871}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39687500-B7D5-4845-A057-407B9BFC4871}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39687500-B7D5-4845-A057-407B9BFC4871}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39687500-B7D5-4845-A057-407B9BFC4871}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E742AB61-19EE-44F3-8F6A-4E27E7D8A491}
+	EndGlobalSection
+EndGlobal

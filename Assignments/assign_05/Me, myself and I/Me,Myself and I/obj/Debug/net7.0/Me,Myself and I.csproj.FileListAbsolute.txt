@@ -1,0 +1,14 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\Me, myself and I\Me,Myself and I\bin\Debug\net7.0\Me,Myself and I.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\Me, myself and I\Me,Myself and I\bin\Debug\net7.0\Me,Myself and I.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\Me, myself and I\Me,Myself and I\bin\Debug\net7.0\Me,Myself and I.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\Me, myself and I\Me,Myself and I\bin\Debug\net7.0\Me,Myself and I.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\Me, myself and I\Me,Myself and I\bin\Debug\net7.0\Me,Myself and I.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\Me, myself and I\Me,Myself and I\obj\Debug\net7.0\Me,Myself and I.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\Me, myself and I\Me,Myself and I\obj\Debug\net7.0\Me,Myself and I.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\Me, myself and I\Me,Myself and I\obj\Debug\net7.0\Me,Myself and I.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\Me, myself and I\Me,Myself and I\obj\Debug\net7.0\Me,Myself and I.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\Me, myself and I\Me,Myself and I\obj\Debug\net7.0\Me,Myself and I.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\Me, myself and I\Me,Myself and I\obj\Debug\net7.0\refint\Me,Myself and I.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\Me, myself and I\Me,Myself and I\obj\Debug\net7.0\Me,Myself and I.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\Me, myself and I\Me,Myself and I\obj\Debug\net7.0\Me,Myself and I.genruntimeconfig.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_05\Me, myself and I\Me,Myself and I\obj\Debug\net7.0\ref\Me,Myself and I.dll

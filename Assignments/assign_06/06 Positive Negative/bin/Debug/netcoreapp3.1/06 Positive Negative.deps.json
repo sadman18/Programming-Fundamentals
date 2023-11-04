@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v3.1",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v3.1": {
+      "06 Positive Negative/1.0.0": {
+        "runtime": {
+          "06 Positive Negative.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "06 Positive Negative/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

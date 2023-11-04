@@ -1,0 +1,14 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\Case\bin\Debug\net6.0\_03_Case.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\Case\bin\Debug\net6.0\_03_Case.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\Case\bin\Debug\net6.0\_03_Case.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\Case\bin\Debug\net6.0\_03_Case.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\Case\bin\Debug\net6.0\_03_Case.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\Case\obj\Debug\net6.0\_03_Case.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\Case\obj\Debug\net6.0\_03_Case.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\Case\obj\Debug\net6.0\_03_Case.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\Case\obj\Debug\net6.0\_03_Case.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\Case\obj\Debug\net6.0\_03_Case.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\Case\obj\Debug\net6.0\refint\_03_Case.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\Case\obj\Debug\net6.0\_03_Case.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\Case\obj\Debug\net6.0\_03_Case.genruntimeconfig.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\Case\obj\Debug\net6.0\ref\_03_Case.dll

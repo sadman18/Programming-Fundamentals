@@ -1,0 +1,14 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotter02\bin\Debug\netcoreapp3.1\Harry Potter and the Sorcerer.txt
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotter02\bin\Debug\netcoreapp3.1\05HarryPotter02.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotter02\bin\Debug\netcoreapp3.1\05HarryPotter02.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotter02\bin\Debug\netcoreapp3.1\05HarryPotter02.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotter02\bin\Debug\netcoreapp3.1\05HarryPotter02.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotter02\bin\Debug\netcoreapp3.1\05HarryPotter02.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotter02\bin\Debug\netcoreapp3.1\05HarryPotter02.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotter02\obj\Debug\netcoreapp3.1\05HarryPotter02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotter02\obj\Debug\netcoreapp3.1\05HarryPotter02.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotter02\obj\Debug\netcoreapp3.1\05HarryPotter02.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotter02\obj\Debug\netcoreapp3.1\05HarryPotter02.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotter02\obj\Debug\netcoreapp3.1\05HarryPotter02.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotter02\obj\Debug\netcoreapp3.1\05HarryPotter02.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week5\05HarryPotter02\obj\Debug\netcoreapp3.1\05HarryPotter02.genruntimeconfig.cache

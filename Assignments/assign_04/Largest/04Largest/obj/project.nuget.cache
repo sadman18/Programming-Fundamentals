@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Zx2jVUoDQ0iVGERjj+enRkK3EAJCguYF8dEe1lGAH8R/EzmpnmH6AeFH6Q+mzrEc5LUV2lEXbzkO/PJf+hsnSQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_04\\Largest\\04Largest\\04Largest.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\case\bin\Debug\netcoreapp3.1\case.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\case\bin\Debug\netcoreapp3.1\case.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\case\bin\Debug\netcoreapp3.1\case.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\case\bin\Debug\netcoreapp3.1\case.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\case\bin\Debug\netcoreapp3.1\case.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\case\bin\Debug\netcoreapp3.1\case.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\case\obj\Debug\netcoreapp3.1\case.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\case\obj\Debug\netcoreapp3.1\case.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\case\obj\Debug\netcoreapp3.1\case.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\case\obj\Debug\netcoreapp3.1\case.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\case\obj\Debug\netcoreapp3.1\case.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\case\obj\Debug\netcoreapp3.1\case.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_03\Case\case\obj\Debug\netcoreapp3.1\case.genruntimeconfig.cache

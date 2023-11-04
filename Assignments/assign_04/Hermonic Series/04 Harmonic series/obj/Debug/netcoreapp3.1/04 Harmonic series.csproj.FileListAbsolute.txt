@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Hermonic Series\04 Harmonic series\bin\Debug\netcoreapp3.1\04 Harmonic series.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Hermonic Series\04 Harmonic series\bin\Debug\netcoreapp3.1\04 Harmonic series.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Hermonic Series\04 Harmonic series\bin\Debug\netcoreapp3.1\04 Harmonic series.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Hermonic Series\04 Harmonic series\bin\Debug\netcoreapp3.1\04 Harmonic series.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Hermonic Series\04 Harmonic series\bin\Debug\netcoreapp3.1\04 Harmonic series.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Hermonic Series\04 Harmonic series\bin\Debug\netcoreapp3.1\04 Harmonic series.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Hermonic Series\04 Harmonic series\obj\Debug\netcoreapp3.1\04 Harmonic series.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Hermonic Series\04 Harmonic series\obj\Debug\netcoreapp3.1\04 Harmonic series.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Hermonic Series\04 Harmonic series\obj\Debug\netcoreapp3.1\04 Harmonic series.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Hermonic Series\04 Harmonic series\obj\Debug\netcoreapp3.1\04 Harmonic series.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Hermonic Series\04 Harmonic series\obj\Debug\netcoreapp3.1\04 Harmonic series.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Hermonic Series\04 Harmonic series\obj\Debug\netcoreapp3.1\04 Harmonic series.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_04\Hermonic Series\04 Harmonic series\obj\Debug\netcoreapp3.1\04 Harmonic series.genruntimeconfig.cache

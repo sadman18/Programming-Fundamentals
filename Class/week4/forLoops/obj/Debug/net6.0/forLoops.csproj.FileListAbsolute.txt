@@ -1,0 +1,14 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week4\forLoops\obj\Debug\net6.0\forLoops.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week4\forLoops\obj\Debug\net6.0\forLoops.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week4\forLoops\obj\Debug\net6.0\forLoops.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week4\forLoops\obj\Debug\net6.0\forLoops.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week4\forLoops\bin\Debug\net6.0\forLoops.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week4\forLoops\bin\Debug\net6.0\forLoops.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week4\forLoops\bin\Debug\net6.0\forLoops.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week4\forLoops\bin\Debug\net6.0\forLoops.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week4\forLoops\bin\Debug\net6.0\forLoops.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week4\forLoops\obj\Debug\net6.0\forLoops.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week4\forLoops\obj\Debug\net6.0\refint\forLoops.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week4\forLoops\obj\Debug\net6.0\forLoops.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week4\forLoops\obj\Debug\net6.0\forLoops.genruntimeconfig.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week4\forLoops\obj\Debug\net6.0\ref\forLoops.dll
