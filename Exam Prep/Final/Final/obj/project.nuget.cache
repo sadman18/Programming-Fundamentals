@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "vxotOx9J0DVrTtNhE/S76/UvJerniyKcxdSKfoeD6MPug3Scp591R1VmiY9Dj2E5IHudk/RfEtpDeV5iBVQQOQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Exam Prep\\Final\\Final\\Final.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

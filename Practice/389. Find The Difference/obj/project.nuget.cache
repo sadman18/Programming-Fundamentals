@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Aa55PO/uX6+R7E6jGnVaNKqD3mWwN7OU0ApVdJ5XgeXqPdHqoPw1IRzrcoinNvqrM0M8paY7UZB3TPbnaGFsDg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Practice\\389. Find The Difference\\389. Find The Difference.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

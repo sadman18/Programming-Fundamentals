@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08DictonaryInventorySystem\bin\Debug\netcoreapp3.1\08DictonaryInventorySystem.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08DictonaryInventorySystem\bin\Debug\netcoreapp3.1\08DictonaryInventorySystem.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08DictonaryInventorySystem\bin\Debug\netcoreapp3.1\08DictonaryInventorySystem.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08DictonaryInventorySystem\bin\Debug\netcoreapp3.1\08DictonaryInventorySystem.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08DictonaryInventorySystem\bin\Debug\netcoreapp3.1\08DictonaryInventorySystem.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08DictonaryInventorySystem\bin\Debug\netcoreapp3.1\08DictonaryInventorySystem.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08DictonaryInventorySystem\obj\Debug\netcoreapp3.1\08DictonaryInventorySystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08DictonaryInventorySystem\obj\Debug\netcoreapp3.1\08DictonaryInventorySystem.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08DictonaryInventorySystem\obj\Debug\netcoreapp3.1\08DictonaryInventorySystem.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08DictonaryInventorySystem\obj\Debug\netcoreapp3.1\08DictonaryInventorySystem.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08DictonaryInventorySystem\obj\Debug\netcoreapp3.1\08DictonaryInventorySystem.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08DictonaryInventorySystem\obj\Debug\netcoreapp3.1\08DictonaryInventorySystem.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08DictonaryInventorySystem\obj\Debug\netcoreapp3.1\08DictonaryInventorySystem.genruntimeconfig.cache

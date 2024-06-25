@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Find\bin\Debug\netcoreapp3.1\08 Find.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Find\bin\Debug\netcoreapp3.1\08 Find.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Find\bin\Debug\netcoreapp3.1\08 Find.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Find\bin\Debug\netcoreapp3.1\08 Find.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Find\bin\Debug\netcoreapp3.1\08 Find.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Find\bin\Debug\netcoreapp3.1\08 Find.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Find\obj\Debug\netcoreapp3.1\08 Find.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Find\obj\Debug\netcoreapp3.1\08 Find.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Find\obj\Debug\netcoreapp3.1\08 Find.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Find\obj\Debug\netcoreapp3.1\08 Find.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Find\obj\Debug\netcoreapp3.1\08 Find.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Find\obj\Debug\netcoreapp3.1\08 Find.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Find\obj\Debug\netcoreapp3.1\08 Find.genruntimeconfig.cache

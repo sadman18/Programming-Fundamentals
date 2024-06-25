@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "6gaC3u+djbNGW7YILrnBFL2P4ybzCVzS2K4CSqV/ebaFTpq1Zm//ngbx0lJG9/3NRoqSBqYgILOHMGRlQHgbEA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Class\\week8\\08DictonaryInventorySystem\\08DictonaryInventorySystem.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

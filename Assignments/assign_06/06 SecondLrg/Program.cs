@@ -13,7 +13,7 @@ namespace _06_SecondLrg
         {
             string[] input = Console.ReadLine().Split(" ");      //15 13 18 19 26 35 22 33 21 27     33  //3 1 2 7 4 8 4 3 5 2 7 9 6 1       8
             int[] numbers = new int[input.Length];
-            int temp=0;
+            int secondHigh=0;
             int max=0;
             for (int i = 0; i < input.Length; i++)
             {
@@ -23,15 +23,19 @@ namespace _06_SecondLrg
                 }
                 // sorting left
 
-                if (max<number)     
+                if (max < number)     
                 {
-                    temp = max;
+                    secondHigh = max;
                     max = number;
+                }
+                else if (secondHigh<number && secondHigh<max)
+                {
+                    secondHigh = number;
                 }
                 
 
             }
-            Console.WriteLine(temp);
+            Console.WriteLine(secondHigh);
 
 
         }

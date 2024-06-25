@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "9vWrikQq9bB27oMaaYc4hU7XqtPgLCwDQXgKlatGIQgvcZuSQR+u7JJc1WrGZ5taP/8Vaaq6kBH/+aaOPD7hsg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_08\\08 Fill up the dictionary\\08 Fill up the dictionary.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

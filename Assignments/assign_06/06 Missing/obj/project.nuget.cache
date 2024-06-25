@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "I/opiikBIQU2aQ26tcfTz029YmpJmVmhlTJXjxJjdpXwy5R1lGRiTL/uW2NzYmop2Nik4WT4pbuzIlDSQICY/A==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_06\\06 Missing\\06 Missing.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

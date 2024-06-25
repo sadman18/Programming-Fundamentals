@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07Calculator\bin\Debug\netcoreapp3.1\07Calculator.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07Calculator\bin\Debug\netcoreapp3.1\07Calculator.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07Calculator\bin\Debug\netcoreapp3.1\07Calculator.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07Calculator\bin\Debug\netcoreapp3.1\07Calculator.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07Calculator\bin\Debug\netcoreapp3.1\07Calculator.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07Calculator\bin\Debug\netcoreapp3.1\07Calculator.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07Calculator\obj\Debug\netcoreapp3.1\07Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07Calculator\obj\Debug\netcoreapp3.1\07Calculator.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07Calculator\obj\Debug\netcoreapp3.1\07Calculator.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07Calculator\obj\Debug\netcoreapp3.1\07Calculator.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07Calculator\obj\Debug\netcoreapp3.1\07Calculator.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07Calculator\obj\Debug\netcoreapp3.1\07Calculator.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07Calculator\obj\Debug\netcoreapp3.1\07Calculator.genruntimeconfig.cache

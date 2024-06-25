@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Cy5v4jfjyBuS5eFxr2fsQZ4bUDhtg1eBi7bh1aGRbRsPYZVmzkEWp1hPRoEZoW+YE9dqgBJ1GMxHxg3XWoWxEg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\Asif\\Assignment 7\\07 Word\\Word.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

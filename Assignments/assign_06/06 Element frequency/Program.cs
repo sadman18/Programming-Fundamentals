@@ -1,42 +1,52 @@
 ﻿//06 Element frequency
+
 //Read in an array of characters. (Your're allowed to use .ToCharArray()) 
 //Count for each character in the array the frequency of it's occurence.
 
 //Tip: Use the ascii values and create an array of integers that houses every single possible character.
+
+//Note: use of Linq-library or Array-library is forbidden!
+
+
+//Input/Output
+//input:
+//hello, world!
+
+//output:
+//Character ' ': 1 times
+//Character '!': 1 times
+//Character ',': 1 times
+//Character 'd': 1 times
+//Character 'e': 1 times
+//Character 'h': 1 times
+//Character 'l': 3 times
+//Character 'o': 2 times
+//Character 'r': 1 times
+//Character 'w': 1 times
+
 using System;
-using System.Linq;
 
-namespace _06_Element_frequency
+class Program
 {
-    internal class Program
+    static void Main(string[] args)
     {
-        static void Main(string[] args)
-        {
-            string input = Console.ReadLine(); //Hello World! //acdc
-            string store = "";
-            int count = 0;
-            for (int i = 0; i < input.Length; i++)
-            {
-                if (!input.Contains(input[i]))
-                {
-                    count = 1;
-                for (int j = i+1; j < input.Length; j++)
-                {
-                    if (input[i] == input[j])
-                    {
-                        count++;
-                    }
-                }
-                }
-                
-                
-                Console.WriteLine($"Character '{input[i]}': {count} times");
-            }
-                
-                
-                
-           
+        string input = Console.ReadLine();
+        char[] charArray = input.ToCharArray();
 
+        int[] charCount = new int[256]; // Assuming ASCII characters
+
+        foreach (char c in charArray)
+        {
+            charCount[c]++;
+        }
+
+        for (int i = 0; i < charCount.Length; i++)
+        {
+            if (charCount[i] > 0)
+            {
+                Console.WriteLine($"Character '{(char)i}': {charCount[i]} times");
+            }
         }
     }
 }
+

@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Reverse\bin\Debug\netcoreapp3.1\06 Reverse.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Reverse\bin\Debug\netcoreapp3.1\06 Reverse.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Reverse\bin\Debug\netcoreapp3.1\06 Reverse.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Reverse\bin\Debug\netcoreapp3.1\06 Reverse.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Reverse\bin\Debug\netcoreapp3.1\06 Reverse.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Reverse\bin\Debug\netcoreapp3.1\06 Reverse.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Reverse\obj\Debug\netcoreapp3.1\06 Reverse.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Reverse\obj\Debug\netcoreapp3.1\06 Reverse.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Reverse\obj\Debug\netcoreapp3.1\06 Reverse.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Reverse\obj\Debug\netcoreapp3.1\06 Reverse.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Reverse\obj\Debug\netcoreapp3.1\06 Reverse.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Reverse\obj\Debug\netcoreapp3.1\06 Reverse.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Reverse\obj\Debug\netcoreapp3.1\06 Reverse.genruntimeconfig.cache

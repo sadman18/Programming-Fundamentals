@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Most used smallest word\bin\Debug\netcoreapp3.1\08 Most used smallest word.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Most used smallest word\bin\Debug\netcoreapp3.1\08 Most used smallest word.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Most used smallest word\bin\Debug\netcoreapp3.1\08 Most used smallest word.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Most used smallest word\bin\Debug\netcoreapp3.1\08 Most used smallest word.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Most used smallest word\bin\Debug\netcoreapp3.1\08 Most used smallest word.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Most used smallest word\bin\Debug\netcoreapp3.1\08 Most used smallest word.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Most used smallest word\obj\Debug\netcoreapp3.1\08 Most used smallest word.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Most used smallest word\obj\Debug\netcoreapp3.1\08 Most used smallest word.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Most used smallest word\obj\Debug\netcoreapp3.1\08 Most used smallest word.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Most used smallest word\obj\Debug\netcoreapp3.1\08 Most used smallest word.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Most used smallest word\obj\Debug\netcoreapp3.1\08 Most used smallest word.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Most used smallest word\obj\Debug\netcoreapp3.1\08 Most used smallest word.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Most used smallest word\obj\Debug\netcoreapp3.1\08 Most used smallest word.genruntimeconfig.cache

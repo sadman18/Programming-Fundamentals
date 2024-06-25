@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Missing\bin\Debug\netcoreapp3.1\06 Missing.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Missing\bin\Debug\netcoreapp3.1\06 Missing.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Missing\bin\Debug\netcoreapp3.1\06 Missing.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Missing\bin\Debug\netcoreapp3.1\06 Missing.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Missing\bin\Debug\netcoreapp3.1\06 Missing.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Missing\bin\Debug\netcoreapp3.1\06 Missing.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Missing\obj\Debug\netcoreapp3.1\06 Missing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Missing\obj\Debug\netcoreapp3.1\06 Missing.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Missing\obj\Debug\netcoreapp3.1\06 Missing.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Missing\obj\Debug\netcoreapp3.1\06 Missing.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Missing\obj\Debug\netcoreapp3.1\06 Missing.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Missing\obj\Debug\netcoreapp3.1\06 Missing.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_06\06 Missing\obj\Debug\netcoreapp3.1\06 Missing.genruntimeconfig.cache

@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week9\09MethodsProject\bin\Debug\netcoreapp3.1\09MethodsProject.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week9\09MethodsProject\bin\Debug\netcoreapp3.1\09MethodsProject.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week9\09MethodsProject\bin\Debug\netcoreapp3.1\09MethodsProject.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week9\09MethodsProject\bin\Debug\netcoreapp3.1\09MethodsProject.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week9\09MethodsProject\bin\Debug\netcoreapp3.1\09MethodsProject.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week9\09MethodsProject\bin\Debug\netcoreapp3.1\09MethodsProject.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week9\09MethodsProject\obj\Debug\netcoreapp3.1\09MethodsProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week9\09MethodsProject\obj\Debug\netcoreapp3.1\09MethodsProject.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week9\09MethodsProject\obj\Debug\netcoreapp3.1\09MethodsProject.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week9\09MethodsProject\obj\Debug\netcoreapp3.1\09MethodsProject.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week9\09MethodsProject\obj\Debug\netcoreapp3.1\09MethodsProject.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week9\09MethodsProject\obj\Debug\netcoreapp3.1\09MethodsProject.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week9\09MethodsProject\obj\Debug\netcoreapp3.1\09MethodsProject.genruntimeconfig.cache

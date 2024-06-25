@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "D/btMrh27m+pxPk76KjKTtq18GMpexNGsLTXfavNV3hYrt93t4S6Db1pgverRn1NtmmIjdfDzayTWi1W6gpd+g==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Class\\week8\\08ListDataBaseExercise\\08ListDataBaseExercise.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

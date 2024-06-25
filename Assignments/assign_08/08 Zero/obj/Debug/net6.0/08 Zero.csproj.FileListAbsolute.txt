@@ -1,0 +1,14 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Zero\bin\Debug\net6.0\08 Zero.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Zero\bin\Debug\net6.0\08 Zero.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Zero\bin\Debug\net6.0\08 Zero.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Zero\bin\Debug\net6.0\08 Zero.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Zero\bin\Debug\net6.0\08 Zero.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Zero\obj\Debug\net6.0\08 Zero.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Zero\obj\Debug\net6.0\08 Zero.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Zero\obj\Debug\net6.0\08 Zero.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Zero\obj\Debug\net6.0\08 Zero.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Zero\obj\Debug\net6.0\08 Zero.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Zero\obj\Debug\net6.0\refint\08 Zero.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Zero\obj\Debug\net6.0\08 Zero.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Zero\obj\Debug\net6.0\08 Zero.genruntimeconfig.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Zero\obj\Debug\net6.0\ref\08 Zero.dll

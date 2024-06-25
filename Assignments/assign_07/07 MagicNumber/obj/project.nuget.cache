@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "PCDc6fOVqLprhrQjcARuYmlHzaQ7RK2bPV53NG9pOBvW/8bFoRzZdXGH9ciAdp/0isUYJjLtrf2ddroM8VU73A==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_07\\07 MagicNumber\\07 MagicNumber.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

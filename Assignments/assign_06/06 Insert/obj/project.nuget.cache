@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "5J0iTEHp/B+Cr1mSCkouFpGol2qDTqRFIGYtaYV/n5FQAZxqfy/XrQPki54Bqo0OZRhQEuaq3SdueHVSz2LCcA==",
+  "dgSpecHash": "tSt8wwFiWmakrNVSHkSSNW+wT9DomVRWZ3RfL/DU+CsEbgxvSEPsy+bq4kZfT+5FvONIYt9/BcxfBrdGGGHe2Q==",
   "success": true,
-  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_06\\06 insert\\06 insert.csproj",
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_06\\06 Insert\\06 insert.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
   ],

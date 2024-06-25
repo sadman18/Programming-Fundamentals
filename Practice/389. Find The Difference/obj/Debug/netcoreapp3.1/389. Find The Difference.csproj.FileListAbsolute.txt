@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Practice\389. Find The Difference\obj\Debug\netcoreapp3.1\389. Find The Difference.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Practice\389. Find The Difference\obj\Debug\netcoreapp3.1\389. Find The Difference.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Practice\389. Find The Difference\obj\Debug\netcoreapp3.1\389. Find The Difference.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Practice\389. Find The Difference\obj\Debug\netcoreapp3.1\389. Find The Difference.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Practice\389. Find The Difference\bin\Debug\netcoreapp3.1\389. Find The Difference.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Practice\389. Find The Difference\bin\Debug\netcoreapp3.1\389. Find The Difference.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Practice\389. Find The Difference\bin\Debug\netcoreapp3.1\389. Find The Difference.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Practice\389. Find The Difference\bin\Debug\netcoreapp3.1\389. Find The Difference.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Practice\389. Find The Difference\bin\Debug\netcoreapp3.1\389. Find The Difference.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Practice\389. Find The Difference\bin\Debug\netcoreapp3.1\389. Find The Difference.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Practice\389. Find The Difference\obj\Debug\netcoreapp3.1\389. Find The Difference.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Practice\389. Find The Difference\obj\Debug\netcoreapp3.1\389. Find The Difference.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Practice\389. Find The Difference\obj\Debug\netcoreapp3.1\389. Find The Difference.genruntimeconfig.cache

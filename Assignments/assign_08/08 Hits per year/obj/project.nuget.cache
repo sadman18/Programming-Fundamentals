@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Z/P0lP7m9QQBHeamznuVD+6Lo8t1cdEK3q8UrzamMAU1vf2N3HzqCgsT+hO8aKjVMlnf8qXf5vYPk7R2VRLBRA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_08\\08 Hits per year\\08 Hits per year.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

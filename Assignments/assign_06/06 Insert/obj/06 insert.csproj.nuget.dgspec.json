@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_06\\06 insert\\06 insert.csproj": {}
+    "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_06\\06 Insert\\06 insert.csproj": {}
   },
   "projects": {
-    "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_06\\06 insert\\06 insert.csproj": {
+    "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_06\\06 Insert\\06 insert.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_06\\06 insert\\06 insert.csproj",
+        "projectUniqueName": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_06\\06 Insert\\06 insert.csproj",
         "projectName": "06 insert",
-        "projectPath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_06\\06 insert\\06 insert.csproj",
+        "projectPath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_06\\06 Insert\\06 insert.csproj",
         "packagesPath": "C:\\Users\\sadma\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_06\\06 insert\\obj\\",
+        "outputPath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_06\\06 Insert\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\sadma\\AppData\\Roaming\\NuGet\\NuGet.Config",

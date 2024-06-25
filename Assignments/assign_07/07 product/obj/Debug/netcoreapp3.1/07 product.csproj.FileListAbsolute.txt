@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 product\obj\Debug\netcoreapp3.1\07 product.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 product\obj\Debug\netcoreapp3.1\07 product.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 product\obj\Debug\netcoreapp3.1\07 product.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 product\obj\Debug\netcoreapp3.1\07 product.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 product\bin\Debug\netcoreapp3.1\07 product.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 product\bin\Debug\netcoreapp3.1\07 product.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 product\bin\Debug\netcoreapp3.1\07 product.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 product\bin\Debug\netcoreapp3.1\07 product.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 product\bin\Debug\netcoreapp3.1\07 product.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 product\bin\Debug\netcoreapp3.1\07 product.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 product\obj\Debug\netcoreapp3.1\07 product.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 product\obj\Debug\netcoreapp3.1\07 product.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 product\obj\Debug\netcoreapp3.1\07 product.genruntimeconfig.cache

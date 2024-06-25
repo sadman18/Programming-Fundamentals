@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 RevisionMethods\bin\Debug\netcoreapp3.1\10 RevisionMethods.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 RevisionMethods\bin\Debug\netcoreapp3.1\10 RevisionMethods.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 RevisionMethods\bin\Debug\netcoreapp3.1\10 RevisionMethods.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 RevisionMethods\bin\Debug\netcoreapp3.1\10 RevisionMethods.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 RevisionMethods\bin\Debug\netcoreapp3.1\10 RevisionMethods.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 RevisionMethods\bin\Debug\netcoreapp3.1\10 RevisionMethods.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 RevisionMethods\obj\Debug\netcoreapp3.1\10 RevisionMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 RevisionMethods\obj\Debug\netcoreapp3.1\10 RevisionMethods.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 RevisionMethods\obj\Debug\netcoreapp3.1\10 RevisionMethods.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 RevisionMethods\obj\Debug\netcoreapp3.1\10 RevisionMethods.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 RevisionMethods\obj\Debug\netcoreapp3.1\10 RevisionMethods.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 RevisionMethods\obj\Debug\netcoreapp3.1\10 RevisionMethods.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 RevisionMethods\obj\Debug\netcoreapp3.1\10 RevisionMethods.genruntimeconfig.cache

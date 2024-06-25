@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Sator Square\bin\Debug\netcoreapp3.1\07 Sator Square.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Sator Square\bin\Debug\netcoreapp3.1\07 Sator Square.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Sator Square\bin\Debug\netcoreapp3.1\07 Sator Square.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Sator Square\bin\Debug\netcoreapp3.1\07 Sator Square.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Sator Square\bin\Debug\netcoreapp3.1\07 Sator Square.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Sator Square\bin\Debug\netcoreapp3.1\07 Sator Square.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Sator Square\obj\Debug\netcoreapp3.1\07 Sator Square.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Sator Square\obj\Debug\netcoreapp3.1\07 Sator Square.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Sator Square\obj\Debug\netcoreapp3.1\07 Sator Square.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Sator Square\obj\Debug\netcoreapp3.1\07 Sator Square.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Sator Square\obj\Debug\netcoreapp3.1\07 Sator Square.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Sator Square\obj\Debug\netcoreapp3.1\07 Sator Square.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Sator Square\obj\Debug\netcoreapp3.1\07 Sator Square.genruntimeconfig.cache

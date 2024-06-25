@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "9JNDwbMbHAH8onDyVsrMAe7rEtOA3ax/8l0gomEs5+C0cHhFeSvszDLnCb/EKYX+hd0BZ3yeX7tV7JWDLEkQXw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_08\\08 Most used smallest word\\08 Most used smallest word.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

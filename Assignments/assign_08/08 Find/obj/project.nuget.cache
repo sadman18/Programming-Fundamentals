@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "EtpsusRJDj5yI7KWGalvRV/yDT47rFIdZ3tuLFROx0FXKedofq7pRY5DYptEUzZ/w36oL+JWnyrW8oA0Eh2Tpw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_08\\08 Find\\08 Find.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

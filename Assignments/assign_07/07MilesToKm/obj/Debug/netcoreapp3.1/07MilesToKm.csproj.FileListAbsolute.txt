@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07MilesToKm\bin\Debug\netcoreapp3.1\07MilesToKm.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07MilesToKm\bin\Debug\netcoreapp3.1\07MilesToKm.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07MilesToKm\bin\Debug\netcoreapp3.1\07MilesToKm.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07MilesToKm\bin\Debug\netcoreapp3.1\07MilesToKm.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07MilesToKm\bin\Debug\netcoreapp3.1\07MilesToKm.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07MilesToKm\bin\Debug\netcoreapp3.1\07MilesToKm.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07MilesToKm\obj\Debug\netcoreapp3.1\07MilesToKm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07MilesToKm\obj\Debug\netcoreapp3.1\07MilesToKm.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07MilesToKm\obj\Debug\netcoreapp3.1\07MilesToKm.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07MilesToKm\obj\Debug\netcoreapp3.1\07MilesToKm.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07MilesToKm\obj\Debug\netcoreapp3.1\07MilesToKm.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07MilesToKm\obj\Debug\netcoreapp3.1\07MilesToKm.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07MilesToKm\obj\Debug\netcoreapp3.1\07MilesToKm.genruntimeconfig.cache

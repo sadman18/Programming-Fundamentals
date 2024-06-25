@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "xyK7v+ewfutGCGY63X0IP4KI7TXTpItDAwwV/lL1t6WouSkO5/I6nXf1e3qpaombGHMNFgS97F7YD+MLqjbefg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_07\\07 Run-length encoding\\07 Run-length encoding.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

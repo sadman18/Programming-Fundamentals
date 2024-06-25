@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Exam Prep\level 4\bin\Debug\netcoreapp3.1\level 4.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Exam Prep\level 4\bin\Debug\netcoreapp3.1\level 4.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Exam Prep\level 4\bin\Debug\netcoreapp3.1\level 4.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Exam Prep\level 4\bin\Debug\netcoreapp3.1\level 4.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Exam Prep\level 4\bin\Debug\netcoreapp3.1\level 4.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Exam Prep\level 4\bin\Debug\netcoreapp3.1\level 4.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Exam Prep\level 4\obj\Debug\netcoreapp3.1\level 4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Exam Prep\level 4\obj\Debug\netcoreapp3.1\level 4.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Exam Prep\level 4\obj\Debug\netcoreapp3.1\level 4.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Exam Prep\level 4\obj\Debug\netcoreapp3.1\level 4.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Exam Prep\level 4\obj\Debug\netcoreapp3.1\level 4.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Exam Prep\level 4\obj\Debug\netcoreapp3.1\level 4.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Exam Prep\level 4\obj\Debug\netcoreapp3.1\level 4.genruntimeconfig.cache

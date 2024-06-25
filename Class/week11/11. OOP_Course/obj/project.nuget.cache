@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "TUl4CgbfHZhA2R5hZKaBsGlP6vR460wFrYPC/aeSPy0aYGkS5j+d9tl+raapmn4bITRnHzBqsnPBGc6czj32XQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Class\\week11\\11. OOP_Course\\11. OOP_Course.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

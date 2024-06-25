@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Words\bin\Debug\netcoreapp3.1\07 Words.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Words\bin\Debug\netcoreapp3.1\07 Words.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Words\bin\Debug\netcoreapp3.1\07 Words.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Words\bin\Debug\netcoreapp3.1\07 Words.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Words\bin\Debug\netcoreapp3.1\07 Words.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Words\bin\Debug\netcoreapp3.1\07 Words.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Words\obj\Debug\netcoreapp3.1\07 Words.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Words\obj\Debug\netcoreapp3.1\07 Words.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Words\obj\Debug\netcoreapp3.1\07 Words.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Words\obj\Debug\netcoreapp3.1\07 Words.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Words\obj\Debug\netcoreapp3.1\07 Words.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Words\obj\Debug\netcoreapp3.1\07 Words.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Words\obj\Debug\netcoreapp3.1\07 Words.genruntimeconfig.cache

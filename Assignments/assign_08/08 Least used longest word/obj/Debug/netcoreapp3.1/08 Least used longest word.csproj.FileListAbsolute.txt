@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Least used longest word\bin\Debug\netcoreapp3.1\08 Least used longest word.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Least used longest word\bin\Debug\netcoreapp3.1\08 Least used longest word.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Least used longest word\bin\Debug\netcoreapp3.1\08 Least used longest word.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Least used longest word\bin\Debug\netcoreapp3.1\08 Least used longest word.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Least used longest word\bin\Debug\netcoreapp3.1\08 Least used longest word.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Least used longest word\bin\Debug\netcoreapp3.1\08 Least used longest word.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Least used longest word\obj\Debug\netcoreapp3.1\08 Least used longest word.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Least used longest word\obj\Debug\netcoreapp3.1\08 Least used longest word.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Least used longest word\obj\Debug\netcoreapp3.1\08 Least used longest word.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Least used longest word\obj\Debug\netcoreapp3.1\08 Least used longest word.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Least used longest word\obj\Debug\netcoreapp3.1\08 Least used longest word.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Least used longest word\obj\Debug\netcoreapp3.1\08 Least used longest word.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Least used longest word\obj\Debug\netcoreapp3.1\08 Least used longest word.genruntimeconfig.cache

@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 MagicNumber\bin\Debug\netcoreapp3.1\07 MagicNumber.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 MagicNumber\bin\Debug\netcoreapp3.1\07 MagicNumber.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 MagicNumber\bin\Debug\netcoreapp3.1\07 MagicNumber.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 MagicNumber\bin\Debug\netcoreapp3.1\07 MagicNumber.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 MagicNumber\bin\Debug\netcoreapp3.1\07 MagicNumber.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 MagicNumber\bin\Debug\netcoreapp3.1\07 MagicNumber.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 MagicNumber\obj\Debug\netcoreapp3.1\07 MagicNumber.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 MagicNumber\obj\Debug\netcoreapp3.1\07 MagicNumber.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 MagicNumber\obj\Debug\netcoreapp3.1\07 MagicNumber.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 MagicNumber\obj\Debug\netcoreapp3.1\07 MagicNumber.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 MagicNumber\obj\Debug\netcoreapp3.1\07 MagicNumber.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 MagicNumber\obj\Debug\netcoreapp3.1\07 MagicNumber.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 MagicNumber\obj\Debug\netcoreapp3.1\07 MagicNumber.genruntimeconfig.cache

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "9CLBdnRqBzhAzjuPhmGzMCIHmR5KL7qS1lN+9DWUVHh6rbFEC0btHTpfZU4aM18jPIWMie2uDjk0s0Read7IUg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\Asif\\Assignment 6\\06 Rotate\\Rotate.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

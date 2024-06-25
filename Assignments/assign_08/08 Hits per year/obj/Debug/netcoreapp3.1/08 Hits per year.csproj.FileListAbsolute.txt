@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Hits per year\bin\Debug\netcoreapp3.1\08 Hits per year.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Hits per year\bin\Debug\netcoreapp3.1\08 Hits per year.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Hits per year\bin\Debug\netcoreapp3.1\08 Hits per year.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Hits per year\bin\Debug\netcoreapp3.1\08 Hits per year.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Hits per year\bin\Debug\netcoreapp3.1\08 Hits per year.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Hits per year\bin\Debug\netcoreapp3.1\08 Hits per year.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Hits per year\obj\Debug\netcoreapp3.1\08 Hits per year.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Hits per year\obj\Debug\netcoreapp3.1\08 Hits per year.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Hits per year\obj\Debug\netcoreapp3.1\08 Hits per year.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Hits per year\obj\Debug\netcoreapp3.1\08 Hits per year.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Hits per year\obj\Debug\netcoreapp3.1\08 Hits per year.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Hits per year\obj\Debug\netcoreapp3.1\08 Hits per year.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Hits per year\obj\Debug\netcoreapp3.1\08 Hits per year.genruntimeconfig.cache

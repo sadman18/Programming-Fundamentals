@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Sort\bin\Debug\netcoreapp3.1\08 Sort.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Sort\bin\Debug\netcoreapp3.1\08 Sort.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Sort\bin\Debug\netcoreapp3.1\08 Sort.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Sort\bin\Debug\netcoreapp3.1\08 Sort.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Sort\bin\Debug\netcoreapp3.1\08 Sort.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Sort\bin\Debug\netcoreapp3.1\08 Sort.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Sort\obj\Debug\netcoreapp3.1\08 Sort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Sort\obj\Debug\netcoreapp3.1\08 Sort.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Sort\obj\Debug\netcoreapp3.1\08 Sort.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Sort\obj\Debug\netcoreapp3.1\08 Sort.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Sort\obj\Debug\netcoreapp3.1\08 Sort.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Sort\obj\Debug\netcoreapp3.1\08 Sort.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Sort\obj\Debug\netcoreapp3.1\08 Sort.genruntimeconfig.cache

@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Emordnilap\bin\Debug\netcoreapp3.1\08 Emordnilap.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Emordnilap\bin\Debug\netcoreapp3.1\08 Emordnilap.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Emordnilap\bin\Debug\netcoreapp3.1\08 Emordnilap.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Emordnilap\bin\Debug\netcoreapp3.1\08 Emordnilap.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Emordnilap\bin\Debug\netcoreapp3.1\08 Emordnilap.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Emordnilap\bin\Debug\netcoreapp3.1\08 Emordnilap.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Emordnilap\obj\Debug\netcoreapp3.1\08 Emordnilap.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Emordnilap\obj\Debug\netcoreapp3.1\08 Emordnilap.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Emordnilap\obj\Debug\netcoreapp3.1\08 Emordnilap.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Emordnilap\obj\Debug\netcoreapp3.1\08 Emordnilap.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Emordnilap\obj\Debug\netcoreapp3.1\08 Emordnilap.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Emordnilap\obj\Debug\netcoreapp3.1\08 Emordnilap.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Emordnilap\obj\Debug\netcoreapp3.1\08 Emordnilap.genruntimeconfig.cache

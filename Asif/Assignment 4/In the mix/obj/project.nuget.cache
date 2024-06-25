@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "q8xoY/T2ortl76Qvr+PycmWrlcAL4ZFHQ6dN/db+2/gaYGx/4enRu12kQI+dqGp4P9CLKt1zVSDpA344rnzq5w==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\Asif\\Assignment 4\\In the mix\\In the mix.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Multiplication\07 Multiplication\bin\Debug\netcoreapp3.1\07 Multiplication.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Multiplication\07 Multiplication\bin\Debug\netcoreapp3.1\07 Multiplication.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Multiplication\07 Multiplication\bin\Debug\netcoreapp3.1\07 Multiplication.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Multiplication\07 Multiplication\bin\Debug\netcoreapp3.1\07 Multiplication.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Multiplication\07 Multiplication\bin\Debug\netcoreapp3.1\07 Multiplication.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Multiplication\07 Multiplication\bin\Debug\netcoreapp3.1\07 Multiplication.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Multiplication\07 Multiplication\obj\Debug\netcoreapp3.1\07 Multiplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Multiplication\07 Multiplication\obj\Debug\netcoreapp3.1\07 Multiplication.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Multiplication\07 Multiplication\obj\Debug\netcoreapp3.1\07 Multiplication.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Multiplication\07 Multiplication\obj\Debug\netcoreapp3.1\07 Multiplication.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Multiplication\07 Multiplication\obj\Debug\netcoreapp3.1\07 Multiplication.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Multiplication\07 Multiplication\obj\Debug\netcoreapp3.1\07 Multiplication.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07 Multiplication\07 Multiplication\obj\Debug\netcoreapp3.1\07 Multiplication.genruntimeconfig.cache

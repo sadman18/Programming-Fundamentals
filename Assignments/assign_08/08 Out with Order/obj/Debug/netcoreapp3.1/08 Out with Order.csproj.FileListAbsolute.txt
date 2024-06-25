@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Out with Order\bin\Debug\netcoreapp3.1\08 Out with Order.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Out with Order\bin\Debug\netcoreapp3.1\08 Out with Order.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Out with Order\bin\Debug\netcoreapp3.1\08 Out with Order.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Out with Order\bin\Debug\netcoreapp3.1\08 Out with Order.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Out with Order\bin\Debug\netcoreapp3.1\08 Out with Order.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Out with Order\bin\Debug\netcoreapp3.1\08 Out with Order.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Out with Order\obj\Debug\netcoreapp3.1\08 Out with Order.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Out with Order\obj\Debug\netcoreapp3.1\08 Out with Order.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Out with Order\obj\Debug\netcoreapp3.1\08 Out with Order.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Out with Order\obj\Debug\netcoreapp3.1\08 Out with Order.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Out with Order\obj\Debug\netcoreapp3.1\08 Out with Order.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Out with Order\obj\Debug\netcoreapp3.1\08 Out with Order.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Out with Order\obj\Debug\netcoreapp3.1\08 Out with Order.genruntimeconfig.cache

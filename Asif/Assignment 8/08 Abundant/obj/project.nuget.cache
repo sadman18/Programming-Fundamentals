@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "l+u4EFM6cgewt+5Z2vDems86Xju0PrnuqJg93XREB0RSVuw5rbySe4mvI66kW5Q/J9vSsHZmkwd31J5+JZn/OQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\Asif\\Assignment 8\\08 Abundant\\Abundant.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

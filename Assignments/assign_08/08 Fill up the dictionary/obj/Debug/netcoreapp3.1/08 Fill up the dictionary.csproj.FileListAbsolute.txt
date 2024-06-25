@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Fill up the dictionary\bin\Debug\netcoreapp3.1\08 Fill up the dictionary.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Fill up the dictionary\bin\Debug\netcoreapp3.1\08 Fill up the dictionary.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Fill up the dictionary\bin\Debug\netcoreapp3.1\08 Fill up the dictionary.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Fill up the dictionary\bin\Debug\netcoreapp3.1\08 Fill up the dictionary.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Fill up the dictionary\bin\Debug\netcoreapp3.1\08 Fill up the dictionary.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Fill up the dictionary\bin\Debug\netcoreapp3.1\08 Fill up the dictionary.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Fill up the dictionary\obj\Debug\netcoreapp3.1\08 Fill up the dictionary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Fill up the dictionary\obj\Debug\netcoreapp3.1\08 Fill up the dictionary.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Fill up the dictionary\obj\Debug\netcoreapp3.1\08 Fill up the dictionary.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Fill up the dictionary\obj\Debug\netcoreapp3.1\08 Fill up the dictionary.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Fill up the dictionary\obj\Debug\netcoreapp3.1\08 Fill up the dictionary.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Fill up the dictionary\obj\Debug\netcoreapp3.1\08 Fill up the dictionary.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_08\08 Fill up the dictionary\obj\Debug\netcoreapp3.1\08 Fill up the dictionary.genruntimeconfig.cache

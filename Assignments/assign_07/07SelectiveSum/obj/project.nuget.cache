@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "p5Cr7i3LV3HMEL2998fS7zMl2j7HU0Ygzl4fVPATp3eYAlxLPQlH0aluay5Xxoyq0MQ7XnPzmuhglHo0Sq2yhg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_07\\07SelectiveSum\\07SelectiveSum.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

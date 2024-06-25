@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07SelectiveSum\bin\Debug\netcoreapp3.1\07SelectiveSum.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07SelectiveSum\bin\Debug\netcoreapp3.1\07SelectiveSum.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07SelectiveSum\bin\Debug\netcoreapp3.1\07SelectiveSum.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07SelectiveSum\bin\Debug\netcoreapp3.1\07SelectiveSum.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07SelectiveSum\bin\Debug\netcoreapp3.1\07SelectiveSum.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07SelectiveSum\bin\Debug\netcoreapp3.1\07SelectiveSum.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07SelectiveSum\obj\Debug\netcoreapp3.1\07SelectiveSum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07SelectiveSum\obj\Debug\netcoreapp3.1\07SelectiveSum.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07SelectiveSum\obj\Debug\netcoreapp3.1\07SelectiveSum.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07SelectiveSum\obj\Debug\netcoreapp3.1\07SelectiveSum.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07SelectiveSum\obj\Debug\netcoreapp3.1\07SelectiveSum.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07SelectiveSum\obj\Debug\netcoreapp3.1\07SelectiveSum.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Assignments\assign_07\07SelectiveSum\obj\Debug\netcoreapp3.1\07SelectiveSum.genruntimeconfig.cache

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "B943QM2JthntN9Gn5mEDr+D+yM7arh1Kdlz55vrlf3nQVlJ3wdD+PemKz7s7X2lU19p11f9lUwlJtuAJhD7F6w==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Assignments\\assign_07\\07Calculator\\07Calculator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 OOP_Hospital\obj\Debug\netcoreapp3.1\10 OOP_Hospital.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 OOP_Hospital\obj\Debug\netcoreapp3.1\10 OOP_Hospital.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 OOP_Hospital\obj\Debug\netcoreapp3.1\10 OOP_Hospital.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 OOP_Hospital\obj\Debug\netcoreapp3.1\10 OOP_Hospital.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 OOP_Hospital\bin\Debug\netcoreapp3.1\10 OOP_Hospital.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 OOP_Hospital\bin\Debug\netcoreapp3.1\10 OOP_Hospital.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 OOP_Hospital\bin\Debug\netcoreapp3.1\10 OOP_Hospital.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 OOP_Hospital\bin\Debug\netcoreapp3.1\10 OOP_Hospital.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 OOP_Hospital\bin\Debug\netcoreapp3.1\10 OOP_Hospital.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 OOP_Hospital\bin\Debug\netcoreapp3.1\10 OOP_Hospital.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 OOP_Hospital\obj\Debug\netcoreapp3.1\10 OOP_Hospital.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 OOP_Hospital\obj\Debug\netcoreapp3.1\10 OOP_Hospital.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week10\10 OOP_Hospital\obj\Debug\netcoreapp3.1\10 OOP_Hospital.genruntimeconfig.cache

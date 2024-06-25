@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "jM32Gaq5WTXjzNLKmgsJc40+gfep0O6Y9dWsgFg4h8foD0291Dj59bl6NxZjnVsAP4xiS1T3yfW/tdGVU9gC4g==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sadma\\Desktop\\Study\\3rd Semester\\Programming Fundamental\\Class\\week7\\exceptionHandling\\ConsoleApp1\\ConsoleApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sadma\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\3.1.32\\microsoft.netcore.app.host.win-x64.3.1.32.nupkg.sha512"
+  ],
+  "logs": []
+}

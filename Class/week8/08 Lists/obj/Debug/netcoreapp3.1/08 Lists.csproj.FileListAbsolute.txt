@@ -1,0 +1,13 @@
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08 Lists\bin\Debug\netcoreapp3.1\08 Lists.exe
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08 Lists\bin\Debug\netcoreapp3.1\08 Lists.deps.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08 Lists\bin\Debug\netcoreapp3.1\08 Lists.runtimeconfig.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08 Lists\bin\Debug\netcoreapp3.1\08 Lists.runtimeconfig.dev.json
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08 Lists\bin\Debug\netcoreapp3.1\08 Lists.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08 Lists\bin\Debug\netcoreapp3.1\08 Lists.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08 Lists\obj\Debug\netcoreapp3.1\08 Lists.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08 Lists\obj\Debug\netcoreapp3.1\08 Lists.AssemblyInfoInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08 Lists\obj\Debug\netcoreapp3.1\08 Lists.AssemblyInfo.cs
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08 Lists\obj\Debug\netcoreapp3.1\08 Lists.csproj.CoreCompileInputs.cache
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08 Lists\obj\Debug\netcoreapp3.1\08 Lists.dll
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08 Lists\obj\Debug\netcoreapp3.1\08 Lists.pdb
+C:\Users\sadma\Desktop\Study\3rd Semester\Programming Fundamental\Class\week8\08 Lists\obj\Debug\netcoreapp3.1\08 Lists.genruntimeconfig.cache
